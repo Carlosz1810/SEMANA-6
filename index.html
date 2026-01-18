@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - Modo Oscuro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="form-container">
+        <form id="registroForm">
+            <h2>Crear Cuenta</h2>
+            
+            <div class="field">
+                <input type="text" id="nombre" placeholder="Nombre completo">
+                <p class="error-text" id="err-nombre">Mínimo 3 letras.</p>
+            </div>
+
+            <div class="field">
+                <input type="email" id="email" placeholder="Correo electrónico">
+                <p class="error-text" id="err-email">Formato de correo no válido.</p>
+            </div>
+
+            <div class="field">
+                <input type="password" id="pass" placeholder="Contraseña">
+                <p class="error-text" id="err-pass">8+ caracteres, 1 número y 1 símbolo.</p>
+            </div>
+
+            <div class="field">
+                <input type="password" id="confirmPass" placeholder="Confirmar contraseña">
+                <p class="error-text" id="err-confirm">Las contraseñas no coinciden.</p>
+            </div>
+
+            <div class="field">
+                <input type="number" id="edad" placeholder="Edad">
+                <p class="error-text" id="err-edad">Debes ser mayor de 18 años.</p>
+            </div>
+
+            <div class="buttons">
+                <button type="submit" id="btnEnviar" disabled>Registrarse</button>
+                <button type="reset" id="btnReset">Limpiar</button>
+            </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

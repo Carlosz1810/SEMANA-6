@@ -1,0 +1,59 @@
+/* Colores y fondo general */
+body {
+    background-color: #121212;
+    color: #ffffff;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.form-container {
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    width: 350px;
+}
+
+h2 { text-align: center; color: #bb86fc; }
+
+.field { margin-bottom: 15px; position: relative; }
+
+input {
+    width: 100%;
+    padding: 12px;
+    background-color: #2c2c2c;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    color: white;
+    box-sizing: border-box;
+}
+
+/* Bordes de validación */
+input.invalid { border-color: #cf6679; }
+input.valid { border-color: #03dac6; }
+
+.error-text {
+    color: #cf6679;
+    font-size: 11px;
+    margin-top: 5px;
+    display: none; /* Se oculta por defecto */
+}
+
+.buttons { display: flex; gap: 10px; margin-top: 20px; }
+
+button {
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#btnEnviar { background-color: #bb86fc; color: #000; }
+#btnEnviar:disabled { background-color: #444; color: #888; cursor: not-allowed; }
+#btnReset { background-color: #333; color: white; }
